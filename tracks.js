@@ -879,6 +879,7 @@ var TRACKS = [
 { vote: 5, rate: 2, rate_max: 0, cycle: 0, zone: '', name: 'Corna Clima, Mirabile, Entratico', kind: 'down', file: 'Cavallina_CornaClimaMirabileEntratico.gpx', link: '2022/03/mirabile', elevation_gain: 88, elevation_loss: 665 },
 { vote: 4, rate: 3, rate_max: 0, cycle: 0, zone: 'cavallina, misma', name: 'Valpredina, Cenate Sopra', kind: 'down', file: 'Cavallina_ValpredinaCenateSopra.gpx', link: '2021/05/valpredina', elevation_gain: 6, elevation_loss: 436 },
 { vote: 3, rate: 1, rate_max: 0, cycle: 0, zone: 'cavallina', name: 'Anello Zandobbio', kind: 'down', file: 'Cavallina_AnelloZandobbio_EBIKE.gpx', link: '2023/05/anello-zandobbio', elevation_gain: 631, elevation_loss: 590 },
+{ vote: 5, rate: 2, rate_max: 3, cycle: 5, zone: 'cavallina', name: 'Monte Bronzone, Viadanica', kind: 'down', file: 'Iseo_BronzoneViadanica.gpx', link: '2026/12/bronzone', elevation_gain: 85, elevation_loss: 1087 },
 
 { vote: 0, rate: 0, rate_max: 0, cycle: 0, zone: 'cavallina', name: 'Salita da Entratico alla Corna Clima', kind: 'up', file: 'Cavallina_SalitaEntraticoCornaClima_EBIKE.gpx', link: '2022/03/mirabile', elevation_gain: 680, elevation_loss: 99 },
 { vote: 0, rate: 0, rate_max: 0, cycle: 0, zone: 'cavallina', name: 'Salita da Entratico ai Prati Alti ', kind: 'up', file: 'Cavallina_SalitaEntraticoLuzzanaPratiAlti_EBIKE.gpx', link: '2022/04/prati-alti-luzzana', elevation_gain: 518, elevation_loss: 1 },
@@ -893,7 +894,6 @@ var TRACKS = [
 { vote: 3, rate: 2, rate_max: 4, cycle: 0, zone: 'cavallina', name: 'Monte Pranz\u00E0, Cesul\u00EC, Casazza', kind: 'down', file: 'Cavallina_PranzaCesuliCasazza.gpx', link: '2022/05/pranza-cesuli-casazza', elevation_gain: 17, elevation_loss: 716 },
 { vote: 3, rate: 2, rate_max: 3, cycle: 0, zone: 'cavallina', name: 'Monte Colombina, Forcellino di Bossico, Bossico, Sovere', kind: 'down', file: 'Cavallina_ColombinaForcellinoBossicoSovere.gpx', link: '2022/06/monte-colombina', elevation_gain: 196, elevation_loss: 1255 },
 { vote: 3, rate: 2, rate_max: 0, cycle: 0, zone: 'cavallina', name: 'Valico di San Fermo, Buca del Corno, Zandobbio', kind: 'down', file: 'Cavallina_SanFermoCornoZandobbio.gpx', link: '2022/06/buca-del-corno', elevation_gain: 306, elevation_loss: 1070 },
-
 { vote: 0, rate: 0, rate_max: 0, cycle: 3, zone: 'cavallina', name: 'Salita Casazza, Colle Gallo, Monte Pranz\u00E0', kind: 'up', file: 'Cavallina_SalitaCasazzaPranza_EBIKE.gpx', link: '2022/05/pranza-cesuli-casazza', elevation_gain: 718, elevation_loss: 14 },
 { vote: 0, rate: 0, rate_max: 0, cycle: 0, zone: 'cavallina', name: 'Salita Endine Gaiano, Forcella di Ranzanico, Monte Grione', kind: 'up', file: 'Cavallina_SalitaEndineForcellaGrione_EBIKE.gpx', link: '2022/02/monte-grione', elevation_gain: 1165, elevation_loss: 42 },
 { vote: 0, rate: 0, rate_max: 0, cycle: 0, zone: 'cavallina', name: 'Salita Endine Gaiano, Forcella di Ranzanico, Malga Lunga', kind: 'up', file: 'Cavallina_SalitaEndineForcellaMalgaLunga_EBIKE.gpx', link: '2022/02/malga-lunga-563', elevation_gain: 1064, elevation_loss: 146 },
@@ -909,5 +909,7 @@ var TRACKS = [
 { vote: 0, rate: 0, rate_max: 0, cycle: 1, zone: 'cavallina', name: 'Salita Solto Collina, Fonteno, Monte Boario', kind: 'up', file: 'Cavallina_SalitaSoltoCollinaBoario_EBIKE.gpx', link: '2022/05/monte-boario', elevation_gain: 812, elevation_loss: 23 },
 { vote: 0, rate: 0, rate_max: 0, cycle: 3, zone: 'cavallina', name: 'Salita Sovere, Falecchio, Monte Colombia', kind: 'up', file: 'Cavallina_SalitaSovereFalecchioColombina_EBILE.gpx', link: '2022/06/monte-colombina', elevation_gain: 1305, elevation_loss: 208 },
 { vote: 0, rate: 0, rate_max: 0, cycle: 0, zone: 'cavallina', name: 'Salita Zandobbio, Grone, Valico San Fermo', kind: 'up', file: 'Cavallina_SalitaZandobbioGroneSanFermo_EBIKE.gpx', link: '2022/06/buca-del-corno', elevation_gain: 827, elevation_loss: 41 },
+{ vote: 0, rate: 0, rate_max: 0, cycle: 8, zone: 'cavallina', name: 'Salita Viadanica, Rolla, Monte Bronzone', kind: 'up', file: 'Iseo_SalitaViadanicaRollaBronzone_EBIKE.gpx', link: '2026/12/bronzone', elevation_gain: 1031, elevation_loss: 16 },
+
 ];
 
